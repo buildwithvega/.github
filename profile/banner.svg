@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" fill="none" role="img" aria-labelledby="title">
+  <title id="title">VEGA Technologies</title>
+  <path fill="#0b1015" d="M0 0H960V240H0Z"/>
+  <g transform="translate(48 41) scale(2.4)"><path d="M8 10h10l18 39-5 11L8 10Z" fill="#b8dcf0"/><path d="m38 36 12-26h6L41 43l-3-7Z" fill="#b8dcf0"/><circle cx="48" cy="51" r="4" fill="#b8dcf0"/></g>
+  <g transform="translate(224 58) scale(1.75)"><g stroke="#f1f3ed" stroke-width="5" stroke-linejoin="miter"><path d="m3 4 22 44L47 4M106 6H66v40h40M66 25h33M171 6h-29l-12 12v16l12 12h29V26h-19M191 48l25-42h7l26 42M201 32h37"/></g></g>
+  <text x="228" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="32" letter-spacing="0.12em" fill="#b5c1ca">TECHNOLOGIES</text>
+  <g stroke="#33434f">
+    <path d="M700 0h260M700 120h260M836 0v240M720 240 830 0M850 240 960 0"/>
+    <circle cx="836" cy="120" r="86"/>
+    <circle cx="836" cy="120" r="114"/>
+  </g>
+  <path stroke="#b8dcf0" stroke-width="2" d="M836 34a86 86 0 0 1 86 86"/>
+  <circle cx="922" cy="120" r="7" fill="#b8dcf0"/>
+</svg>
