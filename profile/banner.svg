@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 240 72" fill="none" role="img" aria-labelledby="title">
+  <title id="title">VEGA Technologies</title>
+  <rect width="240" height="72" fill="#0b1015"/>
+
+  <!-- Standard BrandMark: 40px symbol, 12px gap, 132px lettering column. -->
+  <svg aria-hidden="true" x="28" y="16" width="40" height="40" viewBox="0 0 64 64">
+    <path d="M8 10h10l18 39-5 11L8 10Z" fill="#b8dcf0"/>
+    <path d="m38 36 12-26h6L41 43l-3-7Z" fill="#b8dcf0"/>
+    <circle cx="48" cy="51" r="4" fill="#b8dcf0"/>
+  </svg>
+  <svg aria-hidden="true" x="80" y="11" width="132" height="27.2380952381" viewBox="0 0 252 52">
+    <g stroke="#f1f3ed" stroke-width="5" stroke-linejoin="miter">
+      <path d="m3 4 22 44L47 4M106 6H66v40h40M66 25h33M171 6h-29l-12 12v16l12 12h29V26h-19M191 48l25-42h7l26 42M201 32h37"/>
+    </g>
+  </svg>
+  <!-- Header baseline at 1x: 11 + 27 (rendered height) + 8 (gap) + 11 (ascent). -->
+  <text aria-hidden="true" x="80" y="57" fill="#f1f3ed" font-family="Segoe UI, Arial, Helvetica, sans-serif"
+        font-size="12" font-weight="500" letter-spacing="0.12em">TECHNOLOGIES</text>
+</svg>
